@@ -1,0 +1,8 @@
+{
+  "source": "Kaggle CLI (competitions submissions / leaderboard), read 2026-12-24",
+  "committed_baseline": {"public": 0.687427, "private": 0.67199, "submitted": "2025-06-10"},
+  "best_earlier_submission": {"public": 0.696324, "private": 0.67681, "submitted": "2025-06-04"},
+  "final_rank": 2014,
+  "teams": 2657,
+  "private_score_at_final_rank": {"1": 0.886193, "10": 0.868692, "100": 0.834704, "500": 0.820201, "1000": 0.814866}
+}
