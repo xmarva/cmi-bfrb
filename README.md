@@ -129,7 +129,7 @@ dataset, and [`kaggle/submission.py`](kaggle/submission.py) is the notebook code
 | `scripts/` | baseline audit, inference check, Kaggle bundle |
 | `tests/` | metric, geometry, augmentation and edge-case tests |
 | `reports/` | metrics as JSON and the figures above |
-| `eda/`, `training/`, `inference/`, `features/`, `models/` | the original notebook baseline, kept for reference |
+| `eda/`, `training/`, `inference/`, `models/` | the original notebook baseline, kept for reference |
 
 ## Limits
 

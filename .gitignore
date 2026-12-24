@@ -7,4 +7,5 @@ __pycache__/
 
 # Competition data may not be redistributed; everything here is rebuilt by the pipeline.
 data/
+features/
 artifacts/
